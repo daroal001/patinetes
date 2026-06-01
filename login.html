@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicia Sesión - brillink</title>
+
+    <link rel="stylesheet" href="../../style/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <nav class="nav-title">patinetes</nav>
+            <div class="auth-container">
+                <div class="login"><a href="logon.html">Log on</a></div>
+            </div>
+        </header>
+
+        <aside class="sidebar">
+            <h3>Bienvenid@</h3>
+            <ul>
+                <li><a href="../main/patinetes.html" style="color: white; text-decoration: none;">⬅ Volver al inicio</a></li>
+            </ul>
+        </aside>
+
+        <main class="main">
+            <!-- de aquntrar en 'main' -->
+            <form action="../main/patinetes.html" method="GET">
+                <h2 style="color: #1e3a8a; text-align: center; margin-bottom: 20px;">Acceso Usuari@</h2>
+                
+                <label for="usuario">Correo o Usuario:</label>
+                <input type="text" id="usuario" name="usuario" placeholder="Introduce tu correo" required>
+
+                <label for="password">Contraseña:</label>
+                <input type="password" placeholder="Tu contraseña" required>
+
+                <button type="submit" class="btn-contact" style="width: 100%; margin-top: 20px;">
+                    Entrar
+                </button>
+            </form>
+        </main>
+
+         <footer class="footer">
+            <div class="footer-info">
+                <p><strong> ayuda al cliente</strong></p>
+                <p>redes sociales</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
